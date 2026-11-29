@@ -919,5 +919,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "FOMO Is a Data Feed, and Algorithms Trade Against You Using It",
+    "slug": "fomo-psychology-algorithms-exploit-crypto",
+    "meta_description": "FOMO in crypto is measurable, and algorithms read it before you act. Here's how the exploitation works and one rule that cuts your exposure.",
+    "date": "November 28, 2026",
+    "date_iso": "2026-11-28",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/5784806/pexels-photo-5784806.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-11-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
