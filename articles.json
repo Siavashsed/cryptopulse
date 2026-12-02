@@ -935,5 +935,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Bitcoin Tops Show Up in the Data Months Before the Headlines",
+    "slug": "crypto-market-cycles-data-not-headlines",
+    "meta_description": "Crypto market cycles are easier to read in MVRV, funding and flows than in headlines. Here's what I check and where the data misleads.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Jordan Osei",
+    "image": "https://images.pexels.com/photos/8358044/pexels-photo-8358044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bis.org",
+      "glassnode.com",
+      "coinglass.com",
+      "coinmarketcap.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Binance's 7,000 BTC Hack Showed Where Algo Traders Are Exposed",
+    "slug": "binance-hack-2019-algo-trader-lessons",
+    "meta_description": "Binance lost 7,000 BTC in May 2019. Here's what the hack meant for algo traders, API key hygiene and exchange risk, with numbers.",
+    "date": "May 28, 2019",
+    "date_iso": "2019-05-28",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/7567561/pexels-photo-7567561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "binance.com",
+      "reuters.com",
+      "bitwiseinvestments.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
