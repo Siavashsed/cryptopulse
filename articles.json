@@ -973,5 +973,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Slippage, Fees and Latency Are Eating Your Bot's Profits",
+    "slug": "slippage-fees-latency-bot-profits",
+    "meta_description": "Slippage, fees and latency quietly erase most trading bot edge. Here are the real numbers from live tests, and how to measure your own leak this week.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/7567595/pexels-photo-7567595.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "binance.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
