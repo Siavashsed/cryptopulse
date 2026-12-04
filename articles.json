@@ -990,5 +990,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Full Kelly Will Wreck Your Crypto Bot. Quarter Kelly Won't",
+    "slug": "kelly-criterion-crypto-position-sizing",
+    "meta_description": "Kelly criterion position sizing for crypto bots: why full Kelly blows up automated strategies and how fractional Kelly keeps your edge alive.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Hiroshi Fujita",
+    "image": "https://images.pexels.com/photos/6801649/pexels-photo-6801649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ieeexplore.ieee.org",
+      "edwardothorp.com",
+      "reuters.com",
+      "worldscientific.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
