@@ -1009,5 +1009,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Full Kelly Position Sizing Will Wreck Your Crypto Account",
+    "slug": "kelly-criterion-crypto-position-sizing-2",
+    "meta_description": "Kelly criterion position sizing for crypto traders: why full Kelly fails on volatile coins, and how fractional Kelly keeps drawdowns survivable.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Marcus Webb",
+    "image": "",
+    "outbound_links": [
+      "princeton.edu",
+      "edwardothorp.com",
+      "tandfonline.com"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
