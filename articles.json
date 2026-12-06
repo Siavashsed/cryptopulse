@@ -1027,5 +1027,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Fees, Slippage and Latency Cost My Bot 61% of Its Edge",
+    "slug": "slippage-latency-fees-kill-algo-strategies",
+    "meta_description": "Why slippage, latency and fees quietly kill algorithmic crypto strategies, with real fee math, a live-trading gap I measured, and a cost model to run first.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/5831263/pexels-photo-5831263.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "binance.com",
+      "coinbase.com",
+      "risk.net"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
