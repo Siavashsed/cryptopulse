@@ -1045,5 +1045,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Crypto Bot Needs Five Risk Rules Before It Touches Real Money",
+    "slug": "crypto-algo-risk-management-rules",
+    "meta_description": "Risk management for algorithmic crypto trading: position caps, kill switches, backtest haircuts and exchange risk, from an ex-quant who has blown up a bot.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/8204363/pexels-photo-8204363.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sec.gov",
+      "ams.org"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
