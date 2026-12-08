@@ -1062,5 +1062,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Cross-Exchange Arbitrage in 2027 Is Alive, But Retail Is Mostly Bringing the Wrong Tools",
+    "slug": "cross-exchange-arbitrage-crypto-2027",
+    "meta_description": "Is cross-exchange arbitrage in crypto still worth it in 2027? An ex-quant looks at spreads, real trade costs and the few edges that survive.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/38877606/pexels-photo-38877606.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sciencedirect.com",
+      "binance.com",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
