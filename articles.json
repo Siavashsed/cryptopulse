@@ -1080,5 +1080,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Trading Bot Needs a Kill Switch Before It Needs an Edge",
+    "slug": "risk-management-rules-automated-crypto-strategy",
+    "meta_description": "Risk management rules for automated crypto strategies: position caps, daily loss limits, leverage rules and a kill switch to set before you go live.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/5831674/pexels-photo-5831674.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sec.gov",
+      "coinglass.com",
+      "wikipedia.org",
+      "binance.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Grayscale's Court Win Broke Every Crypto Spread Model I Was Running",
+    "slug": "grayscale-ruling-2023-algorithmic-trading",
+    "meta_description": "The August 2023 Grayscale ruling moved bitcoin 7% in minutes and crushed a popular GBTC discount trade. Here's what systematic traders learned.",
+    "date": "March 28, 2023",
+    "date_iso": "2023-03-28",
+    "author": "Hiroshi Fujita",
+    "image": "https://images.pexels.com/photos/38905596/pexels-photo-38905596.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "sec.gov",
+      "bloomberg.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
