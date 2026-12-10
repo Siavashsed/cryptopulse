@@ -1118,5 +1118,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Trading Bot Fails Silently First: The Alerts and Kill Switches That Catch It",
+    "slug": "monitoring-live-trading-bot-alerts-kill-switches",
+    "meta_description": "Heartbeats, layered kill switches and structured logs: what a quant sets up before a live trading bot touches real money, with numbers from real failures.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/5473298/pexels-photo-5473298.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sec.gov",
+      "coinglass.com",
+      "prometheus.io"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
