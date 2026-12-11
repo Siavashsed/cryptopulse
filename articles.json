@@ -1136,5 +1136,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Crypto Bots Break Within Weeks of Going Live. Mine Did Too",
+    "slug": "why-crypto-bots-fail-live-trading",
+    "meta_description": "Why most crypto bots fail in live trading, from overfit backtests to slippage and dead kill switches, plus a pre-launch risk checklist you can run today.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/38412414/pexels-photo-38412414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ams.org",
+      "sec.gov",
+      "coinglass.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
