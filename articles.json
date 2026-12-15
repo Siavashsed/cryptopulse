@@ -1188,5 +1188,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Exchange APIs Hand You a Hedge Fund Desk, Minus the Safety Net",
+    "slug": "exchange-apis-automated-trading-strategies",
+    "meta_description": "Exchange APIs let code trade for you around the clock. Here's what they really give you, where automated strategies break, and what to lock down first.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/38343512/pexels-photo-38343512.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "binance-docs.github.io",
+      "github.com",
+      "sciencedirect.com",
+      "docs.kraken.com"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
