@@ -1207,5 +1207,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Institutions Track Bitcoin Volatility Skew, Not the Headline Number",
+    "slug": "bitcoin-volatility-skew-term-structure",
+    "meta_description": "The bitcoin volatility patterns institutional desks actually watch: skew, term structure, and the implied versus realized gap. Not the number on your chart.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/38888656/pexels-photo-38888656.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "deribit.com",
+      "cmegroup.com",
+      "jstor.org",
+      "sec.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Bitcoin Lost Half Its Value in a Day and Exposed Every Weak Bot",
+    "slug": "bitcoin-black-thursday-2020-bots",
+    "meta_description": "Black Thursday, March 12, 2020: Bitcoin halved in a day, BitMEX went dark, and Maker took a bad-debt hit. What broke in trading bots, and what to fix.",
+    "date": "November 08, 2020",
+    "date_iso": "2020-11-08",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/19341494/pexels-photo-19341494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "coindesk.com",
+      "blog.bitmex.com",
+      "blog.makerdao.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
