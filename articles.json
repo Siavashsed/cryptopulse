@@ -1246,5 +1246,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Grid Bots Beat Trend Bots Until Bitcoin Stops Ranging",
+    "slug": "grid-vs-trend-bots-regime-test",
+    "meta_description": "Grid bots vs trend-following bots, tested through 2022 to 2024. Which one pays in chop, which one survives a breakout, and how to pick.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Jordan Osei",
+    "image": "https://images.pexels.com/photos/38375328/pexels-photo-38375328.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "binance.com",
+      "coinmarketcap.com",
+      "sciencedirect.com",
+      "academic.oup.com"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
