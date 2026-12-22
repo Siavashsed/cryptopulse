@@ -1265,5 +1265,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Funding Rate Is a Bill, and Leverage Multiplies It",
+    "slug": "funding-rate-bill-futures-traders",
+    "meta_description": "Funding rates charge futures traders every few hours. Here's the math, what the number signals, and when it should keep you out of a trade.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/6770610/pexels-photo-6770610.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bitmex.com",
+      "binance.com",
+      "hyperliquid.gitbook.io",
+      "bis.org",
+      "arxiv.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
