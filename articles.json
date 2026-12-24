@@ -1285,5 +1285,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $100 Bitcoin Buy Beats the Average Price, Not Risk",
+    "slug": "crypto-dca-math-cost-vs-risk",
+    "meta_description": "Dollar-cost averaging into crypto lowers your cost below the average price. Here's the math, and where it stops protecting you.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/8370757/pexels-photo-8370757.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "corporate.vanguard.com",
+      "bis.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Bitcoin Lost Half Its Value, Then BitMEX Went Dark",
+    "slug": "bitcoin-black-thursday-2020-bot-failures",
+    "meta_description": "Bitcoin's March 2020 crash exposed how trading bots, BitMEX liquidations and MakerDAO auctions break under stress. What algo traders should fix.",
+    "date": "November 14, 2020",
+    "date_iso": "2020-11-14",
+    "author": "Hiroshi Fujita",
+    "image": "https://images.pexels.com/photos/7267506/pexels-photo-7267506.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fred.stlouisfed.org",
+      "blog.bitmex.com",
+      "medium.com",
+      "arxiv.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
