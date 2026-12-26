@@ -1323,5 +1323,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your FOMO Arrives Late, and the Bots Are Already Selling",
+    "slug": "fomo-crypto-bots-selling-to-you",
+    "meta_description": "How FOMO works on crypto traders, how algorithms read it in order flow and funding, and one rule that stops you buying their exit.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Jordan Osei",
+    "image": "https://images.pexels.com/photos/36713414/pexels-photo-36713414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bis.org",
+      "onlinelibrary.wiley.com",
+      "arxiv.org"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
