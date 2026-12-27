@@ -1341,5 +1341,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Bitcoin Peaked Near $126,000 While a Famous Signal Stayed Quiet",
+    "slug": "crypto-market-cycles-data-not-headlines-2",
+    "meta_description": "Read crypto market cycles through data: MVRV, ETF flows and funding rates tell you more than headlines, if you know where each one fails.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "David Kim",
+    "image": "https://images.pexels.com/photos/39083988/pexels-photo-39083988.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "glassnode.com",
+      "nber.org",
+      "sec.gov",
+      "onlinelibrary.wiley.com",
+      "coinglass.com",
+      "bis.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
