@@ -1362,5 +1362,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your 3.1 Sharpe Crypto Backtest Is Probably Lying to You",
+    "slug": "backtesting-crypto-strategies-without-fooling-yourself",
+    "meta_description": "Backtesting crypto strategies goes wrong through overfitting, look-ahead bias and dead coins. Here's how to catch each one before it costs you.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/41450043/pexels-photo-41450043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ams.org",
+      "papers.ssrn.com",
+      "freqtrade.io",
+      "github.com"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
