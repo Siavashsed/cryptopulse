@@ -1381,5 +1381,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Slippage Is Why Your Winning Crypto Backtest Bleeds Cash Live",
+    "slug": "crypto-backtest-slippage-market-impact",
+    "meta_description": "Slippage and market impact turn profitable crypto backtests into live losses. How to price both before your bot spends real money.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "David Kim",
+    "image": "https://images.pexels.com/photos/5831662/pexels-photo-5831662.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "binance.com",
+      "arxiv.org",
+      "coinglass.com",
+      "developers.binance.com"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
