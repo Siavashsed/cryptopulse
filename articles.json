@@ -1400,5 +1400,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Crypto Backtest Is Lying. Walk-Forward Testing Catches It",
+    "slug": "walk-forward-optimization-crypto-traders",
+    "meta_description": "Walk-forward optimization tests your crypto bot on data it never saw. Here's how to set windows, score results and spot an overfit strategy.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/6771008/pexels-photo-6771008.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "papers.ssrn.com",
+      "wiley.com",
+      "binance.com",
+      "ams.org",
+      "vectorbt.dev",
+      "freqtrade.io"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
