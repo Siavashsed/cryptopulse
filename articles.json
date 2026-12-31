@@ -1421,5 +1421,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Kelly Says Risk 25% on That Trade. Risk 6% Instead",
+    "slug": "kelly-criterion-crypto-position-sizing-3",
+    "meta_description": "Kelly criterion position sizing for crypto: why quarter Kelly beats full Kelly, with the math, drawdown odds and a sizing formula.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Jordan Osei",
+    "image": "https://images.pexels.com/photos/39212596/pexels-photo-39212596.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "princeton.edu",
+      "bis.org",
+      "gwern.net",
+      "stat.berkeley.edu"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Bitcoin Lost Half Its Value, and the Bots' Plumbing Broke",
+    "slug": "bitcoin-black-thursday-2020-bots-2",
+    "meta_description": "Bitcoin's March 2020 crash exposed algorithmic trading's weak point: exchanges, gas fees and liquidation engines that failed under stress.",
+    "date": "April 05, 2020",
+    "date_iso": "2020-04-05",
+    "author": "Marcus Webb",
+    "image": "https://images.pexels.com/photos/6770515/pexels-photo-6770515.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fred.stlouisfed.org",
+      "blog.bitmex.com",
+      "medium.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
