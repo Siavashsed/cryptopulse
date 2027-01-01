@@ -1460,5 +1460,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Order Book Signal Is Real. Fees Will Eat It.",
+    "slug": "order-book-imbalance-algorithmic-trading",
+    "meta_description": "Order book imbalance can hint at the next price tick. Here's what market microstructure tells algo traders, and why taker fees change the math.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/5833808/pexels-photo-5833808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "arxiv.org",
+      "papers.ssrn.com",
+      "developers.binance.com",
+      "cftc.gov",
+      "binance.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
