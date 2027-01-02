@@ -1480,5 +1480,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "That 400 BTC Bid Wall Is Probably Lying to You",
+    "slug": "order-book-depth-before-price-moves",
+    "meta_description": "Order book depth shows how far price can be pushed, not where it'll go. Here's how algo traders read liquidity, imbalance and fake walls.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "David Kim",
+    "image": "https://images.pexels.com/photos/8358035/pexels-photo-8358035.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "arxiv.org",
+      "sec.gov",
+      "developers.binance.com"
+    ],
+    "posted_iso": "2027-01-02",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
